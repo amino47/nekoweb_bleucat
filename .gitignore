@@ -1,0 +1,23 @@
+# Eleventy build output
+_site/
+
+# Eleventy cache (e.g. eleventy-fetch / eleventy-img)
+.cache/
+.11ty-cache/
+
+# Dependencies
+node_modules/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Logs & OS/Editor files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
