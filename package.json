@@ -17,5 +17,9 @@
   "bugs": {
     "url": "https://github.com/amino47/nekoweb_bleucat/issues"
   },
-  "homepage": "https://github.com/amino47/nekoweb_bleucat#readme"
+  "homepage": "https://github.com/amino47/nekoweb_bleucat#readme",
+  "dependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "@11ty/eleventy-plugin-rss": "^3.1.0"
+  }
 }
